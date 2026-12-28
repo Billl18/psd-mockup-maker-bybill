@@ -33,3 +33,13 @@ python3 scripts/run_patchy.py scratch/job.js
 > **Disclaimer:** fondasi runtime **Patchy** bersifat **open-source (MIT)** dan dapat dirakit sendiri dari sumber terbuka. Paket ini bernilai pada **kurasi Skill Mockup teruji, skrip analisa/QA, packaging siap marketplace, panduan, dan prompt workflow**.
 
 Lihat [`LICENSE`](LICENSE) dan [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). Pembeli bebas memakai untuk produksi komersial/klien & ngulik pribadi, **dilarang memperjualbelikan ulang atau membagikan ulang** paket `Skill/`, `scripts/`, panduan, dan prompt-nya.
+
+---
+
+## Contoh Hasil
+
+### 1. Multi-Surface Packaging (Box — 3 Sisi Perspektif)
+![Area seleksi Coverage QA dan hasil mockup PSD box multi-surface](docs/demo-box-multisurface.png)
+
+### 2. Full-Object Apparel (Kaos — Masking Oklusi Hanger & Shadow Alami)
+![Area seleksi Coverage QA dan hasil mockup PSD kaos full-object](docs/demo-tshirt-apparel.png)
