@@ -76,6 +76,7 @@ Susunan dari atas ke bawah (label **`blue`** untuk semua layer editable/FX sesua
 5. `Background Photo` *(jika ada layer ubah warna objek, namai `Color [item]` dengan label `blue`)*
 
 ### Gaya Desain Placeholder `"Mockup Here"`
+- **Sumber Artwork (Wajib AI Image Gen Bila Tersedia)**: di Gemini Web App / agen yang memiliki tool generate gambar bawaan (**Nano Banana** / image generator), **generate grafis `"Mockup Here"` dengan tool gambar AI**, **bukan** menggambar kotak wireframe/border kaku bertuliskan `PRINT SAFE ZONE` pakai Python/PIL. *(Untuk apparel/mug polos, minta latar putih/polos solid lalu hapus latar dengan rapi menjadi PNG transparan.)*
 - **Latar Transparan vs Penuh (Wajib Rapi & Penuh Estetika Magnific)**:
   - **Apparel & Keramik/Kanvas Polos** (**kaos, hoodie, topi, totebag, mug polos**): isi Smart Object **WAJIB memakai PNG transparan** dengan grafis ditempatkan di **zona aman tengah** (dada / depan mahkota / tengah mug) — JANGAN menaruh kotak background solid yang menutupi warna bahan asli.
   - **Kemasan & Sampul Cetak Penuh** (**kemasan snack/ciki, pouch, sachet, kaleng, botol berlabel penuh, box kardus, buku/majalah**): buat **desain grafis full-bleed penuh 100% kanvas Smart Object** (berlatar warna/pola kaya khas produk komersial dengan teks utama `"Mockup Here"`), JANGAN hanya menaruh 1 stiker kecil mengambang di tengah bidang kosong.
